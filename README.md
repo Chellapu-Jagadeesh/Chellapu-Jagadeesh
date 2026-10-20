@@ -3,13 +3,13 @@
 <h1 align="center"> I'm Chellapu Jagadeesh</h1>
 <h3 align="center">🚀 Future Engineer | Turning Coffee into Code</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=chellapu-jagadeesh" alt="chellapu-jagadeesh" /></a> </p>
+
 
 - 👨‍💻 I'm Currently pursuing a **Bachelor of Technology in Computer Science and Engineering (CSE)**
 
 - 🌱 I’m currently learning **Data Structures and Algorithms**
 
-- 💬 Ask me about **java, python, and c programming.**
+- 💬 Ask me about **Java, Python, and C and C++ programming.**
 
 - 📫 How to reach me **jagachellapu2005@gmail.com**
 
